@@ -22,8 +22,6 @@ void setup() {
 
 void loop() {
   // MODE NORMAL (loop terus seperti traffic light asli)
-
-  // 1. HIJAU
   digitalWrite(GreenTraffic, HIGH);
   digitalWrite(YellowTraffic, LOW);
   digitalWrite(RedTraffic, LOW);
@@ -34,7 +32,6 @@ void loop() {
     return;
   }
 
-  // 2. KUNING
   digitalWrite(GreenTraffic, LOW);
   digitalWrite(YellowTraffic, HIGH);
   delay(2000);
@@ -44,7 +41,6 @@ void loop() {
     return;
   }
 
-  // 3. MERAH
   digitalWrite(YellowTraffic, LOW);
   digitalWrite(RedTraffic, HIGH);
   delay(6000);
@@ -55,7 +51,7 @@ void loop() {
   }
 }
 
-// Interrupt: hanya set flag
+// Interrupt
 void PedWait() {
   crossRequest = true;
 }
